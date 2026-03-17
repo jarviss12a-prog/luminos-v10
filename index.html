@@ -1,0 +1,1737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luminos Peptides — Research Grade Compounds</title>
+<meta name="description" content="Premium research-grade peptides. 99.4% average purity. GMP-compliant US manufacturing. Third-party HPLC tested with COA on every order.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<style>
+/* ============================================
+   LUMINOS PEPTIDES V10 — PYRAMID LOGO VERSION
+   ============================================ */
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --blue-primary: #2563eb;
+  --blue-light: #93c5fd;
+  --blue-glow: #3b82f6;
+  --blue-deep: #1e40af;
+  --blue-darker: #1e3a8a;
+  --bg-dark: #0a0f1a;
+  --bg-card: #0f1629;
+  --bg-card-hover: #131b33;
+  --bg-surface: #111827;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --border-subtle: rgba(148,163,184,0.08);
+  --border-light: rgba(148,163,184,0.12);
+  --amber: #f59e0b;
+  --green: #10b981;
+  --red-hot: #ef4444;
+  --font-head: 'Space Grotesk', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Grain overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px;
+}
+
+/* Grid pattern overlay */
+.grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(37,99,235,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37,99,235,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+}
+
+/* Gradient mesh blobs */
+.mesh-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+  opacity: 0.15;
+}
+
+/* ============ REVEAL ANIMATIONS ============ */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+.reveal-delay-5 { transition-delay: 0.5s; }
+
+/* ============ TYPOGRAPHY ============ */
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-head); font-weight: 600; }
+
+.section-label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.section-label::before {
+  content: '';
+  width: 32px;
+  height: 1px;
+  background: var(--blue-primary);
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.section-sub {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+/* ============ CONTAINER ============ */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ============ BUTTONS ============ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.8rem 1.75rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.btn-primary {
+  background: var(--blue-primary);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(37,99,235,0.3), inset 0 1px 0 rgba(255,255,255,0.1);
+}
+.btn-primary:hover {
+  background: #3b82f6;
+  box-shadow: 0 0 30px rgba(37,99,235,0.5), inset 0 1px 0 rgba(255,255,255,0.15);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+}
+.btn-outline:hover {
+  border-color: var(--blue-primary);
+  color: var(--blue-light);
+  background: rgba(37,99,235,0.05);
+  transform: translateY(-2px);
+}
+
+/* ============ NAV ============ */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 0 1.5rem;
+  transition: all 0.3s ease;
+  background: rgba(10,15,26,0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid transparent;
+}
+.nav.scrolled {
+  background: rgba(10,15,26,0.92);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+.nav-logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.nav-logo-text .brand {
+  font-family: var(--font-head);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--text-primary);
+  text-transform: uppercase;
+}
+.nav-logo-text .sub {
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s;
+  letter-spacing: 0.01em;
+}
+.nav-links a:hover { color: var(--text-primary); }
+.nav-cta {
+  font-size: 0.85rem !important;
+  padding: 0.6rem 1.4rem !important;
+}
+
+/* Mobile menu */
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+  background: none;
+  border: none;
+}
+.burger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--text-primary);
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+.burger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.burger.active span:nth-child(2) { opacity: 0; }
+.burger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 72px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10,15,26,0.98);
+  backdrop-filter: blur(20px);
+  z-index: 999;
+  padding: 2rem;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  transition: color 0.2s;
+}
+.mobile-menu a:hover { color: var(--text-primary); }
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .burger { display: flex; }
+}
+
+/* ============ HERO ============ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 0 80px;
+  overflow: hidden;
+}
+.hero .mesh-blob.b1 {
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, var(--blue-primary), transparent 70%);
+  top: -200px; right: -200px;
+  opacity: 0.12;
+}
+.hero .mesh-blob.b2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, var(--blue-deep), transparent 70%);
+  bottom: -100px; left: -100px;
+  opacity: 0.08;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(37,99,235,0.1);
+  border: 1px solid rgba(37,99,235,0.2);
+  border-radius: 100px;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--blue-light);
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+.hero-badge .dot {
+  width: 6px; height: 6px;
+  background: var(--blue-primary);
+  border-radius: 50%;
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(37,99,235,0.4); }
+  50% { opacity: 0.7; box-shadow: 0 0 0 6px rgba(37,99,235,0); }
+}
+.hero h1 {
+  font-size: clamp(2.5rem, 5.5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+}
+.hero h1 .accent {
+  background: linear-gradient(135deg, var(--blue-light), var(--blue-primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-sub {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  max-width: 540px;
+}
+.hero-ctas {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 3.5rem;
+  flex-wrap: wrap;
+}
+.hero-stats {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.hero-stat .val {
+  font-family: var(--font-head);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.hero-stat .label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* Hero vial illustration */
+.hero-visual {
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 420px;
+  height: 500px;
+  z-index: 1;
+  opacity: 0.35;
+}
+.hero-visual .vial-glow {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(37,99,235,0.3), transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  animation: vial-pulse 4s ease-in-out infinite;
+}
+@keyframes vial-pulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.3; }
+  50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.5; }
+}
+
+@media (max-width: 900px) {
+  .hero-visual { display: none; }
+  .hero-stats { gap: 1.5rem; }
+}
+
+/* ============ TRUST BAR / MARQUEE ============ */
+.trust-bar {
+  background: var(--blue-primary);
+  padding: 0.75rem 0;
+  overflow: hidden;
+  position: relative;
+}
+.marquee-track {
+  display: flex;
+  animation: marquee 30s linear infinite;
+  width: max-content;
+}
+.marquee-track span {
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff;
+  padding: 0 2rem;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ============ FEATURED PRODUCTS ============ */
+.featured {
+  position: relative;
+  padding: 100px 0;
+  overflow: hidden;
+}
+.featured .mesh-blob {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(37,99,235,0.08), transparent 70%);
+  top: -100px; left: -200px;
+}
+.featured-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+/* Product card */
+.product-card {
+  background: linear-gradient(135deg, var(--bg-card) 0%, rgba(15,22,41,0.8) 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 1.5rem;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.product-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(37,99,235,0.05), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 14px;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(37,99,235,0.25);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4), 0 0 40px rgba(37,99,235,0.08);
+}
+.product-card:hover::before { opacity: 1; }
+
+.product-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+.product-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+}
+.badge-bestseller { background: rgba(16,185,129,0.15); color: var(--green); }
+.badge-new { background: rgba(37,99,235,0.15); color: var(--blue-light); }
+.badge-hot { background: rgba(239,68,68,0.15); color: var(--red-hot); }
+.badge-bundle { background: rgba(168,85,247,0.15); color: #c084fc; }
+
+.product-vial {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+.vial-icon {
+  width: 48px;
+  height: 90px;
+  border: 2px solid rgba(147,197,253,0.2);
+  border-radius: 6px 6px 12px 12px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.vial-icon::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 8px;
+  background: rgba(147,197,253,0.15);
+  border-radius: 3px 3px 0 0;
+  border: 2px solid rgba(147,197,253,0.2);
+  border-bottom: none;
+}
+.vial-fill {
+  width: 100%;
+  height: 65%;
+  background: linear-gradient(180deg, rgba(37,99,235,0.3), rgba(37,99,235,0.15));
+  border-radius: 0 0 10px 10px;
+  position: relative;
+}
+.vial-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: rgba(147,197,253,0.4);
+}
+
+.product-card h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+.product-card .price {
+  font-family: var(--font-head);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--blue-light);
+  position: relative;
+  z-index: 1;
+}
+.product-card .price span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+.product-card .category-tag {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.25rem;
+  position: relative;
+  z-index: 1;
+}
+.product-card .add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.65rem;
+  margin-top: 1rem;
+  background: rgba(37,99,235,0.1);
+  border: 1px solid rgba(37,99,235,0.2);
+  border-radius: 8px;
+  color: var(--blue-light);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+.product-card .add-btn:hover {
+  background: rgba(37,99,235,0.2);
+  border-color: rgba(37,99,235,0.4);
+}
+
+/* ============ CATALOG SECTION ============ */
+.catalog {
+  position: relative;
+  padding: 100px 0;
+}
+.catalog-filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.filter-btn {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.5rem 1.1rem;
+  border-radius: 100px;
+  border: 1px solid var(--border-subtle);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+.filter-btn:hover {
+  border-color: var(--blue-primary);
+  color: var(--text-primary);
+}
+.filter-btn.active {
+  background: var(--blue-primary);
+  border-color: var(--blue-primary);
+  color: #fff;
+}
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.catalog-grid .product-card {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+}
+.catalog-grid .product-card.hidden {
+  display: none;
+}
+.catalog-count {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+.catalog-count strong {
+  color: var(--text-primary);
+}
+
+/* ============ RESEARCH NAVIGATOR ============ */
+.navigator {
+  position: relative;
+  padding: 100px 0;
+  background: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-surface) 50%, var(--bg-dark) 100%);
+}
+.nav-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+.nav-areas {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.nav-area-btn {
+  font-family: var(--font-body);
+  text-align: left;
+  padding: 0.9rem 1.2rem;
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.nav-area-btn:hover {
+  border-color: var(--blue-primary);
+  color: var(--text-primary);
+  background: rgba(37,99,235,0.05);
+}
+.nav-area-btn.active {
+  background: rgba(37,99,235,0.1);
+  border-color: var(--blue-primary);
+  color: var(--blue-light);
+}
+.nav-area-btn i { width: 18px; height: 18px; }
+.nav-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  align-content: start;
+}
+.nav-result-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 1.2rem;
+  transition: all 0.3s ease;
+}
+.nav-result-card:hover {
+  border-color: rgba(37,99,235,0.3);
+  transform: translateY(-3px);
+}
+.nav-result-card h4 {
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+}
+.nav-result-card .price {
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: var(--blue-light);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .nav-grid {
+    grid-template-columns: 1fr;
+  }
+  .nav-areas {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+/* ============ QUALITY SECTION ============ */
+.quality {
+  position: relative;
+  padding: 100px 0;
+  overflow: hidden;
+}
+.quality-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+.quality-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.quality-item {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+.quality-num {
+  font-family: var(--font-head);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--blue-primary);
+  min-width: 40px;
+  opacity: 0.6;
+}
+.quality-item h4 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+.quality-item p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.coa-card {
+  background: linear-gradient(135deg, var(--bg-card), rgba(37,99,235,0.05));
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.coa-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 70% 30%, rgba(37,99,235,0.06), transparent 50%);
+  pointer-events: none;
+}
+.coa-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+.coa-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: relative;
+}
+.coa-spec {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.coa-spec .spec-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.coa-spec .spec-value {
+  font-family: var(--font-head);
+  font-weight: 600;
+  color: var(--blue-light);
+}
+
+@media (max-width: 768px) {
+  .quality-grid { grid-template-columns: 1fr; }
+}
+
+/* ============ CATEGORIES GRID ============ */
+.categories {
+  position: relative;
+  padding: 100px 0;
+}
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 3rem;
+}
+.cat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.cat-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(37,99,235,0.08), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.cat-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(37,99,235,0.3);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.3);
+}
+.cat-card:hover::after { opacity: 1; }
+.cat-card .cat-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(37,99,235,0.1);
+  border-radius: 12px;
+  color: var(--blue-light);
+  position: relative;
+  z-index: 1;
+}
+.cat-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+  position: relative;
+  z-index: 1;
+}
+.cat-card p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .cat-grid { grid-template-columns: 1fr; }
+}
+
+/* ============ DISCLAIMER ============ */
+.disclaimer {
+  background: rgba(245,158,11,0.08);
+  border-top: 1px solid rgba(245,158,11,0.2);
+  border-bottom: 1px solid rgba(245,158,11,0.2);
+  padding: 1.5rem 0;
+}
+.disclaimer-inner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.disclaimer-icon {
+  color: var(--amber);
+  flex-shrink: 0;
+}
+.disclaimer p {
+  font-size: 0.8rem;
+  color: rgba(245,158,11,0.8);
+  line-height: 1.6;
+}
+.disclaimer strong {
+  color: var(--amber);
+}
+
+/* ============ FOOTER ============ */
+.footer {
+  position: relative;
+  padding: 80px 0 40px;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+.footer-brand .brand-text {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+.footer-brand p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 280px;
+}
+.footer h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.footer-links a {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--text-primary); }
+.footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-bottom p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.footer-bottom-links {
+  display: flex;
+  gap: 1.5rem;
+}
+.footer-bottom-links a {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-bottom-links a:hover { color: var(--text-secondary); }
+
+@media (max-width: 768px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+/* ============ SCROLL TO TOP ============ */
+.scroll-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 44px;
+  height: 44px;
+  background: var(--blue-primary);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(37,99,235,0.3);
+}
+.scroll-top.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scroll-top:hover {
+  background: #3b82f6;
+  transform: translateY(-2px);
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <svg width="40" height="44" viewBox="0 0 40 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="20,2 36,30 4,30" fill="#2563eb"/>
+        <line x1="8" y1="31" x2="3" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.7"/>
+        <line x1="14" y1="31" x2="12" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.5"/>
+        <line x1="20" y1="31" x2="20" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.8"/>
+        <line x1="26" y1="31" x2="28" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.5"/>
+        <line x1="32" y1="31" x2="37" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.7"/>
+      </svg>
+      <div class="nav-logo-text">
+        <span class="brand">Luminos</span>
+        <span class="sub">Peptides</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#catalog">Catalog</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#quality">Lab Reports</a></li>
+      <li><a href="#navigator">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#catalog" class="btn btn-primary nav-cta">Shop Now</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#catalog" onclick="closeMobile()">Catalog</a>
+  <a href="#categories" onclick="closeMobile()">Categories</a>
+  <a href="#quality" onclick="closeMobile()">Lab Reports</a>
+  <a href="#navigator" onclick="closeMobile()">About</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#catalog" class="btn btn-primary" style="margin-top:1rem;justify-content:center;" onclick="closeMobile()">Shop Now</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="grid-bg"></div>
+  <div class="mesh-blob b1"></div>
+  <div class="mesh-blob b2"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="dot"></span>
+        Research Grade Peptides
+      </div>
+      <h1 class="reveal reveal-delay-1">The Standard in <span class="accent">Precision Research</span> Compounds.</h1>
+      <p class="hero-sub reveal reveal-delay-2">Every product manufactured in GMP-compliant US facilities. Third-party HPLC tested. Certificate of Analysis on every order.</p>
+      <div class="hero-ctas reveal reveal-delay-3">
+        <a href="#catalog" class="btn btn-primary"><i data-lucide="flask-conical" style="width:16px;height:16px;"></i> Browse Catalog</a>
+        <a href="#quality" class="btn btn-outline"><i data-lucide="file-check" style="width:16px;height:16px;"></i> View Lab Reports</a>
+      </div>
+      <div class="hero-stats reveal reveal-delay-4">
+        <div class="hero-stat">
+          <span class="val">99.4%</span>
+          <span class="label">Avg Purity</span>
+        </div>
+        <div class="hero-stat">
+          <span class="val">48h</span>
+          <span class="label">Fulfillment</span>
+        </div>
+        <div class="hero-stat">
+          <span class="val">74+</span>
+          <span class="label">Compounds</span>
+        </div>
+        <div class="hero-stat">
+          <span class="val">GMP</span>
+          <span class="label">Certified</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="vial-glow"></div>
+  </div>
+</section>
+
+<!-- ============ TRUST BAR ============ -->
+<div class="trust-bar">
+  <div class="marquee-track">
+    <span>99%+ Purity Guaranteed</span><span>·</span>
+    <span>Third-Party HPLC Tested</span><span>·</span>
+    <span>GMP Compliant</span><span>·</span>
+    <span>COA Every Order</span><span>·</span>
+    <span>48h Fulfillment</span><span>·</span>
+    <span>US Manufactured</span><span>·</span>
+    <span>99%+ Purity Guaranteed</span><span>·</span>
+    <span>Third-Party HPLC Tested</span><span>·</span>
+    <span>GMP Compliant</span><span>·</span>
+    <span>COA Every Order</span><span>·</span>
+    <span>48h Fulfillment</span><span>·</span>
+    <span>US Manufactured</span><span>·</span>
+    <span>99%+ Purity Guaranteed</span><span>·</span>
+    <span>Third-Party HPLC Tested</span><span>·</span>
+    <span>GMP Compliant</span><span>·</span>
+    <span>COA Every Order</span><span>·</span>
+    <span>48h Fulfillment</span><span>·</span>
+    <span>US Manufactured</span><span>·</span>
+  </div>
+</div>
+
+<!-- ============ FEATURED PRODUCTS ============ -->
+<section class="featured" id="featured">
+  <div class="mesh-blob"></div>
+  <div class="container">
+    <div class="featured-header">
+      <div>
+        <div class="section-label reveal">Featured Compounds</div>
+        <h2 class="section-title reveal reveal-delay-1">Most Requested</h2>
+        <p class="section-sub reveal reveal-delay-2">Our highest-demand research compounds, verified to ≥99% purity.</p>
+      </div>
+      <a href="#catalog" class="btn btn-outline reveal reveal-delay-2">View All <i data-lucide="arrow-right" style="width:16px;height:16px;"></i></a>
+    </div>
+    <div class="product-grid" id="featuredGrid">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ FULL CATALOG ============ -->
+<section class="catalog" id="catalog">
+  <div class="grid-bg"></div>
+  <div class="container">
+    <div class="section-label reveal">Full Catalog</div>
+    <h2 class="section-title reveal reveal-delay-1">All Research Compounds</h2>
+    <p class="section-sub reveal reveal-delay-2" style="margin-bottom:2rem;">Browse our complete inventory of research-grade peptides and compounds.</p>
+    
+    <div class="catalog-filters reveal reveal-delay-3" id="catalogFilters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="glp1">GLP-1</button>
+      <button class="filter-btn" data-filter="recovery">Recovery</button>
+      <button class="filter-btn" data-filter="growth">Growth</button>
+      <button class="filter-btn" data-filter="cognitive">Cognitive</button>
+      <button class="filter-btn" data-filter="longevity">Longevity</button>
+      <button class="filter-btn" data-filter="sexual">Sexual Health</button>
+      <button class="filter-btn" data-filter="wellness">Wellness</button>
+      <button class="filter-btn" data-filter="accessories">Accessories</button>
+    </div>
+    <div class="catalog-count reveal reveal-delay-3"><strong id="productCount">0</strong> products</div>
+    <div class="catalog-grid" id="catalogGrid">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH NAVIGATOR ============ -->
+<section class="navigator" id="navigator">
+  <div class="container">
+    <div class="section-label reveal">Research Navigator</div>
+    <h2 class="section-title reveal reveal-delay-1">Find Your Compound</h2>
+    <p class="section-sub reveal reveal-delay-2">Select a research area to discover relevant compounds for your studies.</p>
+    <div class="nav-grid reveal reveal-delay-3">
+      <div class="nav-areas" id="navAreas">
+        <!-- Populated by JS -->
+      </div>
+      <div class="nav-results" id="navResults">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUALITY / TRANSPARENCY ============ -->
+<section class="quality" id="quality">
+  <div class="grid-bg"></div>
+  <div class="container">
+    <div class="section-label reveal">Quality Assurance</div>
+    <h2 class="section-title reveal reveal-delay-1">Uncompromising Transparency</h2>
+    <p class="section-sub reveal reveal-delay-2">Every compound we ship meets the highest standards in research-grade purity and documentation.</p>
+    <div class="quality-grid">
+      <div class="quality-list">
+        <div class="quality-item reveal">
+          <span class="quality-num">01</span>
+          <div>
+            <h4>US-Based GMP Manufacturing</h4>
+            <p>All compounds synthesized in FDA-registered, GMP-compliant facilities within the United States.</p>
+          </div>
+        </div>
+        <div class="quality-item reveal reveal-delay-1">
+          <span class="quality-num">02</span>
+          <div>
+            <h4>Third-Party HPLC Testing</h4>
+            <p>Independent laboratory verification via high-performance liquid chromatography on every batch.</p>
+          </div>
+        </div>
+        <div class="quality-item reveal reveal-delay-2">
+          <span class="quality-num">03</span>
+          <div>
+            <h4>Certificate of Analysis</h4>
+            <p>A detailed COA ships with every single order, documenting purity, identity, and sterility results.</p>
+          </div>
+        </div>
+        <div class="quality-item reveal reveal-delay-3">
+          <span class="quality-num">04</span>
+          <div>
+            <h4>≥99% Purity Standard</h4>
+            <p>Our average batch purity is 99.4%, exceeding industry benchmarks for research-grade compounds.</p>
+          </div>
+        </div>
+        <div class="quality-item reveal reveal-delay-4">
+          <span class="quality-num">05</span>
+          <div>
+            <h4>Cold-Chain Shipping</h4>
+            <p>Temperature-sensitive compounds shipped with insulated packaging and ice packs to preserve integrity.</p>
+          </div>
+        </div>
+      </div>
+      <div class="coa-card reveal">
+        <h3>Sample COA Specifications</h3>
+        <div class="coa-specs">
+          <div class="coa-spec">
+            <span class="spec-label">Purity (HPLC)</span>
+            <span class="spec-value">≥ 99.2%</span>
+          </div>
+          <div class="coa-spec">
+            <span class="spec-label">Molecular Weight</span>
+            <span class="spec-value">Confirmed</span>
+          </div>
+          <div class="coa-spec">
+            <span class="spec-label">Appearance</span>
+            <span class="spec-value">White Lyophilized Powder</span>
+          </div>
+          <div class="coa-spec">
+            <span class="spec-label">Solubility</span>
+            <span class="spec-value">Bacteriostatic Water</span>
+          </div>
+          <div class="coa-spec">
+            <span class="spec-label">Endotoxin</span>
+            <span class="spec-value">&lt; 0.1 EU/mg</span>
+          </div>
+          <div class="coa-spec">
+            <span class="spec-label">Sterility</span>
+            <span class="spec-value">Pass</span>
+          </div>
+          <div class="coa-spec" style="border:none;padding-bottom:0;">
+            <span class="spec-label">Storage</span>
+            <span class="spec-value">-20°C Lyophilized</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="categories" id="categories">
+  <div class="container">
+    <div class="section-label reveal">Browse by Category</div>
+    <h2 class="section-title reveal reveal-delay-1">Research Categories</h2>
+    <p class="section-sub reveal reveal-delay-2">Explore our catalog organized by research application.</p>
+    <div class="cat-grid">
+      <a class="cat-card reveal" onclick="filterCatalog('glp1')">
+        <div class="cat-icon"><i data-lucide="flame" style="width:24px;height:24px;"></i></div>
+        <h3>GLP-1 / Metabolic</h3>
+        <p>21 compounds</p>
+      </a>
+      <a class="cat-card reveal reveal-delay-1" onclick="filterCatalog('recovery')">
+        <div class="cat-icon"><i data-lucide="heart-pulse" style="width:24px;height:24px;"></i></div>
+        <h3>Recovery</h3>
+        <p>9 compounds</p>
+      </a>
+      <a class="cat-card reveal reveal-delay-2" onclick="filterCatalog('growth')">
+        <div class="cat-icon"><i data-lucide="trending-up" style="width:24px;height:24px;"></i></div>
+        <h3>Growth Hormone</h3>
+        <p>6 compounds</p>
+      </a>
+      <a class="cat-card reveal reveal-delay-3" onclick="filterCatalog('cognitive')">
+        <div class="cat-icon"><i data-lucide="brain" style="width:24px;height:24px;"></i></div>
+        <h3>Cognitive</h3>
+        <p>3 compounds</p>
+      </a>
+      <a class="cat-card reveal" onclick="filterCatalog('longevity')">
+        <div class="cat-icon"><i data-lucide="hourglass" style="width:24px;height:24px;"></i></div>
+        <h3>Longevity</h3>
+        <p>7 compounds</p>
+      </a>
+      <a class="cat-card reveal reveal-delay-1" onclick="filterCatalog('sexual')">
+        <div class="cat-icon"><i data-lucide="zap" style="width:24px;height:24px;"></i></div>
+        <h3>Sexual Health</h3>
+        <p>4 compounds</p>
+      </a>
+      <a class="cat-card reveal reveal-delay-2" onclick="filterCatalog('wellness')">
+        <div class="cat-icon"><i data-lucide="shield-check" style="width:24px;height:24px;"></i></div>
+        <h3>NAD+ / Wellness</h3>
+        <p>6 compounds</p>
+      </a>
+      <a class="cat-card reveal reveal-delay-3" onclick="filterCatalog('accessories')">
+        <div class="cat-icon"><i data-lucide="package" style="width:24px;height:24px;"></i></div>
+        <h3>Accessories</h3>
+        <p>5 items</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DISCLAIMER ============ -->
+<div class="disclaimer" id="faq">
+  <div class="container">
+    <div class="disclaimer-inner">
+      <div class="disclaimer-icon">
+        <i data-lucide="triangle-alert" style="width:24px;height:24px;"></i>
+      </div>
+      <p><strong>Research Use Only.</strong> Products sold by Luminos Peptides are intended strictly for in-vitro research and laboratory use. They are not intended for human consumption, therapeutic, or diagnostic use. By purchasing, you confirm you are a qualified researcher and agree to use products in compliance with all applicable laws and regulations.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <svg width="36" height="40" viewBox="0 0 40 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="20,2 36,30 4,30" fill="#2563eb"/>
+          <line x1="8" y1="31" x2="3" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.7"/>
+          <line x1="14" y1="31" x2="12" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.5"/>
+          <line x1="20" y1="31" x2="20" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.8"/>
+          <line x1="26" y1="31" x2="28" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.5"/>
+          <line x1="32" y1="31" x2="37" y2="42" stroke="#93c5fd" stroke-width="1.2" opacity="0.7"/>
+        </svg>
+        <div class="brand-text">Luminos Peptides</div>
+        <p>Research-grade compounds. Third-party tested. Certificate of Analysis on every order.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul class="footer-links">
+          <li><a href="#" onclick="filterCatalog('glp1')">GLP-1 Peptides</a></li>
+          <li><a href="#" onclick="filterCatalog('recovery')">Recovery</a></li>
+          <li><a href="#" onclick="filterCatalog('growth')">Growth Hormone</a></li>
+          <li><a href="#" onclick="filterCatalog('longevity')">Longevity</a></li>
+          <li><a href="#" onclick="filterCatalog('wellness')">NAD+ / Wellness</a></li>
+          <li><a href="#" onclick="filterCatalog('accessories')">Accessories</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#quality">Lab Reports</a></li>
+          <li><a href="#quality">Quality Assurance</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Wholesale</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul class="footer-links">
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns Policy</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Contact Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Luminos Peptides. All rights reserved. Research use only.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to top -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+  <i data-lucide="chevron-up" style="width:20px;height:20px;"></i>
+</button>
+
+<script>
+// ============================================
+// PRODUCT DATA
+// ============================================
+const products = [
+  // GLP-1 / Metabolic
+  { name: "Semaglutide 5mg", price: 65, category: "glp1", badge: null },
+  { name: "Semaglutide 10mg", price: 100, category: "glp1", badge: null },
+  { name: "Tirzepatide 15mg", price: 125, category: "glp1", badge: null },
+  { name: "Tirzepatide 20mg", price: 129, category: "glp1", badge: null },
+  { name: "Tirzepatide 30mg", price: 169, category: "glp1", badge: "bestseller" },
+  { name: "Tirzepatide 60mg", price: 260, category: "glp1", badge: null },
+  { name: "Tirzepatide 100mg", price: 465, category: "glp1", badge: null },
+  { name: "Retatrutide 5mg", price: 65, category: "glp1", badge: "new" },
+  { name: "Retatrutide 10mg", price: 165, category: "glp1", badge: "new" },
+  { name: "Retatrutide 20mg", price: 180, category: "glp1", badge: null },
+  { name: "Retatrutide 40mg", price: 260, category: "glp1", badge: null },
+  { name: "Cagrilintide 5mg", price: 110, category: "glp1", badge: null },
+  { name: "Cagri/Sema 5/5mg", price: 125, category: "glp1", badge: null },
+  { name: "Cagri/Tirz 7.5/1.5mg", price: 129, category: "glp1", badge: null },
+  { name: "Cagri/Reta 1/10mg", price: 150, category: "glp1", badge: null },
+  { name: "Mazdutide 6mg", price: 90, category: "glp1", badge: "new" },
+  { name: "Survodutide 6mg", price: 80, category: "glp1", badge: "new" },
+  { name: "AOD-9604 5mg", price: 40, category: "glp1", badge: null },
+  { name: "Tesofensine 100mcg", price: 60, category: "glp1", badge: null },
+  { name: "5-Amino-1MQ 50mg", price: 190, category: "glp1", badge: null },
+  { name: "5-Amino-1MQ 75mg", price: 75, category: "glp1", badge: null },
+  // Recovery
+  { name: "BPC-157 5mg", price: 36, category: "recovery", badge: "bestseller" },
+  { name: "BPC-157 10mg", price: 65, category: "recovery", badge: null },
+  { name: "BPC-157 Capsules", price: 40, category: "recovery", badge: null },
+  { name: "TB-500 5mg", price: 55, category: "recovery", badge: null },
+  { name: "TB-500 10mg", price: 90, category: "recovery", badge: null },
+  { name: "BPC-157/TB-500 Blend", price: 59, category: "recovery", badge: "bundle" },
+  { name: "KPV 10mg", price: 55, category: "recovery", badge: null },
+  { name: "KLOW Blend", price: 150, category: "recovery", badge: "bundle" },
+  { name: "GLOW Blend", price: 95, category: "recovery", badge: "bundle" },
+  // Growth Hormone
+  { name: "CJC-1295/Ipamorelin Blend", price: 60, category: "growth", badge: "bestseller" },
+  { name: "Sermorelin 10mg", price: 64, category: "growth", badge: null },
+  { name: "Tesamorelin 10mg", price: 55, category: "growth", badge: null },
+  { name: "Tesamorelin/Ipamorelin Blend", price: 120, category: "growth", badge: null },
+  { name: "IGF-1 LR3", price: 85, category: "growth", badge: null },
+  { name: "MOTS-C 10mg", price: 35, category: "growth", badge: "new" },
+  // Cognitive
+  { name: "Semax 10mg", price: 35, category: "cognitive", badge: null },
+  { name: "Selank 5mg", price: 35, category: "cognitive", badge: null },
+  { name: "DSIP 5mg", price: 45, category: "cognitive", badge: null },
+  // Longevity
+  { name: "Epithalon 10mg", price: 45, category: "longevity", badge: null },
+  { name: "GHK-Cu 100mg", price: 45, category: "longevity", badge: "new" },
+  { name: "GHK Basic 100mg", price: 55, category: "longevity", badge: null },
+  { name: "Snap-8 20mg", price: 60, category: "longevity", badge: null },
+  { name: "SS-31 50mg", price: 175, category: "longevity", badge: null },
+  { name: "SLU-PP-332", price: 99, category: "longevity", badge: "new" },
+  { name: "Thymosin Alpha-1 10mg", price: 65, category: "longevity", badge: null },
+  // Sexual Health
+  { name: "PT-141 10mg", price: 50, category: "sexual", badge: "hot" },
+  { name: "Melanotan I", price: 29, category: "sexual", badge: null },
+  { name: "Melanotan II", price: 29, category: "sexual", badge: "hot" },
+  { name: "Kisspeptin 10mg", price: 45, category: "sexual", badge: null },
+  // NAD+ / Wellness
+  { name: "NAD+ 500mg", price: 50, category: "wellness", badge: "bestseller" },
+  { name: "NAD+ 1000mg", price: 99, category: "wellness", badge: null },
+  { name: "Glutathione 1500mg", price: 95, category: "wellness", badge: null },
+  { name: "Lipo-B", price: 75, category: "wellness", badge: null },
+  { name: "Lipo-C 10mL", price: 85, category: "wellness", badge: null },
+  { name: "B12 10mL", price: 55, category: "wellness", badge: null },
+  // Accessories
+  { name: "BAC Water 2mL", price: 5, category: "accessories", badge: null },
+  { name: "BAC Water 10mL", price: 10, category: "accessories", badge: null },
+  { name: "BAC Water Bundle 3x10mL", price: 25, category: "accessories", badge: null },
+  { name: "Acetic Acid 3mL", price: 6, category: "accessories", badge: null },
+  { name: "Peptide Case", price: 27, category: "accessories", badge: null },
+];
+
+const categoryLabels = {
+  glp1: "GLP-1 / Metabolic",
+  recovery: "Recovery",
+  growth: "Growth Hormone",
+  cognitive: "Cognitive",
+  longevity: "Longevity",
+  sexual: "Sexual Health",
+  wellness: "NAD+ / Wellness",
+  accessories: "Accessories"
+};
+
+const badgeClasses = {
+  bestseller: { cls: "badge-bestseller", text: "Best Seller" },
+  new: { cls: "badge-new", text: "New" },
+  hot: { cls: "badge-hot", text: "Hot" },
+  bundle: { cls: "badge-bundle", text: "Bundle" }
+};
+
+// ============================================
+// RENDER PRODUCT CARD
+// ============================================
+function renderCard(product, small) {
+  const badge = product.badge ? badgeClasses[product.badge] : null;
+  return `
+    <div class="product-card reveal" data-category="${product.category}">
+      <div class="card-top">
+        <span class="category-tag">${categoryLabels[product.category]}</span>
+        ${badge ? `<span class="product-badge ${badge.cls}">${badge.text}</span>` : ''}
+      </div>
+      <div class="product-vial">
+        <div class="vial-icon"><div class="vial-fill"></div></div>
+      </div>
+      <h3>${product.name}</h3>
+      <div class="price">$${product.price} <span>USD</span></div>
+      <button class="add-btn"><i data-lucide="plus" style="width:14px;height:14px;"></i> Add to Cart</button>
+    </div>
+  `;
+}
+
+// ============================================
+// FEATURED PRODUCTS
+// ============================================
+const featuredNames = ["BPC-157 5mg", "Semaglutide 5mg", "Tirzepatide 30mg", "Retatrutide 5mg", "NAD+ 500mg", "CJC-1295/Ipamorelin Blend"];
+const featuredProducts = featuredNames.map(n => products.find(p => p.name === n));
+document.getElementById('featuredGrid').innerHTML = featuredProducts.map(p => renderCard(p)).join('');
+
+// ============================================
+// FULL CATALOG
+// ============================================
+function renderCatalog(filter) {
+  const grid = document.getElementById('catalogGrid');
+  const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+  grid.innerHTML = filtered.map(p => renderCard(p)).join('');
+  document.getElementById('productCount').textContent = filtered.length;
+  
+  // Re-init icons
+  if (window.lucide) lucide.createIcons();
+  
+  // Re-observe for scroll animations
+  requestAnimationFrame(() => {
+    grid.querySelectorAll('.reveal').forEach(el => {
+      observer.observe(el);
+      // Immediately check if visible
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 40) {
+        el.classList.add('visible');
+      }
+    });
+  });
+}
+
+// Filter buttons
+document.getElementById('catalogFilters').addEventListener('click', e => {
+  if (e.target.classList.contains('filter-btn')) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    e.target.classList.add('active');
+    renderCatalog(e.target.dataset.filter);
+  }
+});
+
+function filterCatalog(cat) {
+  // Scroll to catalog
+  document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+  // Set active filter
+  setTimeout(() => {
+    document.querySelectorAll('.filter-btn').forEach(b => {
+      b.classList.remove('active');
+      if (b.dataset.filter === cat) b.classList.add('active');
+    });
+    renderCatalog(cat);
+  }, 400);
+}
+
+// Initial render
+renderCatalog('all');
+
+// ============================================
+// RESEARCH NAVIGATOR
+// ============================================
+const researchAreas = [
+  { name: "Weight Management", icon: "flame", compounds: ["Semaglutide 5mg", "Semaglutide 10mg", "Tirzepatide 30mg", "Retatrutide 5mg", "AOD-9604 5mg", "Tesofensine 100mcg", "5-Amino-1MQ 50mg"] },
+  { name: "Tissue Repair", icon: "heart-pulse", compounds: ["BPC-157 5mg", "BPC-157 10mg", "TB-500 5mg", "TB-500 10mg", "BPC-157/TB-500 Blend", "KPV 10mg"] },
+  { name: "Growth & Performance", icon: "trending-up", compounds: ["CJC-1295/Ipamorelin Blend", "Sermorelin 10mg", "Tesamorelin 10mg", "IGF-1 LR3", "MOTS-C 10mg"] },
+  { name: "Neuroprotection", icon: "brain", compounds: ["Semax 10mg", "Selank 5mg", "DSIP 5mg", "NAD+ 500mg"] },
+  { name: "Anti-Aging", icon: "hourglass", compounds: ["Epithalon 10mg", "GHK-Cu 100mg", "GHK Basic 100mg", "SS-31 50mg", "NAD+ 1000mg", "Thymosin Alpha-1 10mg"] },
+  { name: "Skin & Tanning", icon: "sun", compounds: ["Melanotan I", "Melanotan II", "GHK-Cu 100mg", "Snap-8 20mg", "GLOW Blend"] },
+];
+
+const navAreasEl = document.getElementById('navAreas');
+const navResultsEl = document.getElementById('navResults');
+
+navAreasEl.innerHTML = researchAreas.map((area, i) => `
+  <button class="nav-area-btn ${i === 0 ? 'active' : ''}" data-index="${i}">
+    <i data-lucide="${area.icon}" style="width:18px;height:18px;"></i>
+    ${area.name}
+  </button>
+`).join('');
+
+function showNavResults(idx) {
+  const area = researchAreas[idx];
+  const compounds = area.compounds.map(name => products.find(p => p.name === name)).filter(Boolean);
+  navResultsEl.innerHTML = compounds.map(p => {
+    const badge = p.badge ? badgeClasses[p.badge] : null;
+    return `
+      <div class="nav-result-card">
+        ${badge ? `<span class="product-badge ${badge.cls}" style="margin-bottom:0.5rem;display:inline-block;">${badge.text}</span>` : ''}
+        <h4>${p.name}</h4>
+        <div class="price">$${p.price}</div>
+      </div>
+    `;
+  }).join('');
+}
+showNavResults(0);
+
+navAreasEl.addEventListener('click', e => {
+  const btn = e.target.closest('.nav-area-btn');
+  if (!btn) return;
+  document.querySelectorAll('.nav-area-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  showNavResults(parseInt(btn.dataset.index));
+});
+
+// ============================================
+// SCROLL ANIMATIONS
+// ============================================
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ============================================
+// NAV SCROLL STATE
+// ============================================
+const nav = document.getElementById('nav');
+const scrollTopBtn = document.getElementById('scrollTop');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+  if (window.scrollY > 600) {
+    scrollTopBtn.classList.add('visible');
+  } else {
+    scrollTopBtn.classList.remove('visible');
+  }
+});
+
+scrollTopBtn.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// ============================================
+// MOBILE MENU
+// ============================================
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+burger.addEventListener('click', () => {
+  burger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+
+function closeMobile() {
+  burger.classList.remove('active');
+  mobileMenu.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ============================================
+// INIT LUCIDE ICONS
+// ============================================
+document.addEventListener('DOMContentLoaded', () => {
+  if (window.lucide) lucide.createIcons();
+});
+</script>
+</body>
+</html>
